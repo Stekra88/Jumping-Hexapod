@@ -11,9 +11,11 @@
 - [ :heavy_check_mark: ] **Teoretické výpočty:** Stanovení odhadem potřebného krouticího momentu, otáček a výkonu aktuátoru pro potřebné zrychlení při odrazu a dopadu.
 
 ### Fáze 2: Simulační prostředí & Matematický model (MuJoCo)
-- [ - ] **Základní model v MuJoCo:** Vytvoření 1D modelu jedné nohy / zkušebního rigu pro pár protilehlých nohou na svislém vedení.
-- [ - ] **Základní řízení:** Polohování, řízení modelu 
-- [ - ] **Řízení dopadu (Dampening):** Návrh impedančního řízení v ose Z.
+- [ :heavy_check_mark: ] **Základní model v MuJoCo:** Vytvoření 1D modelu jedné nohy / zkušebního rigu pro pár protilehlých nohou na svislém vedení.
+- [ :heavy_check_mark: ] **Základní řízení:** Polohování, řízení modelu 
+- [ :heavy_check_mark: ] **Řízení dopadu (Dampening):** Návrh impedančního řízení v ose Z.
+- [ - ] **Ověření vhodnosti aktuátorů**
+- [ - ] **Nalezení vhodné konfigurace pro daný aktuátor**
 
 ### Fáze 3: Návrh hardwaru & Výroba 1. demonstrátoru
 - [ - ] **Výběr komponent:** Specifikace brushless motoru a řídicí jednotky s podporou CAN-FD.
